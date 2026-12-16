@@ -1,0 +1,131 @@
+{
+  "nome": "Marés de Vidro (demo)",
+  "cartas": [
+    {
+      "nome": "Caranguejo de Bolso",
+      "raridade": "comum",
+      "custo": 1,
+      "poder": 1,
+      "vida": 2,
+      "tipo": "criatura — caranguejo",
+      "texto": "Quando entra, olhe a carta do topo."
+    },
+    {
+      "nome": "Rede de Pesca Velha",
+      "raridade": "comum",
+      "custo": 2,
+      "poder": 0,
+      "vida": 4,
+      "tipo": "artefato",
+      "texto": "Criaturas atacantes pagam 1 a mais."
+    },
+    {
+      "nome": "Gaivota Mensageira",
+      "raridade": "comum",
+      "custo": 2,
+      "poder": 2,
+      "vida": 1,
+      "tipo": "criatura — ave",
+      "texto": "Voar."
+    },
+    {
+      "nome": "Faroleiro Aposentado",
+      "raridade": "comum",
+      "custo": 3,
+      "poder": 2,
+      "vida": 3,
+      "tipo": "criatura — humano",
+      "texto": "No fim do turno, ganhe 1 de vida."
+    },
+    {
+      "nome": "Onda Teimosa",
+      "raridade": "comum",
+      "custo": 3,
+      "poder": 3,
+      "vida": 2,
+      "tipo": "criatura — elemental",
+      "texto": "Não pode ser bloqueada por criaturas de custo 1."
+    },
+    {
+      "nome": "Cais Abandonado",
+      "raridade": "comum",
+      "custo": 4,
+      "poder": 3,
+      "vida": 4,
+      "tipo": "criatura — espírito",
+      "texto": "—"
+    },
+    {
+      "nome": "Capitã do Nevoeiro",
+      "raridade": "incomum",
+      "custo": 4,
+      "poder": 3,
+      "vida": 4,
+      "tipo": "criatura — pirata",
+      "texto": "Outros piratas ganham +1/+0."
+    },
+    {
+      "nome": "Âncora de Prata",
+      "raridade": "incomum",
+      "custo": 3,
+      "poder": 2,
+      "vida": 5,
+      "tipo": "artefato — equipamento",
+      "texto": "A criatura equipada tem vigilância."
+    },
+    {
+      "nome": "Sereia do Porto",
+      "raridade": "incomum",
+      "custo": 5,
+      "poder": 4,
+      "vida": 4,
+      "tipo": "criatura — sereia",
+      "texto": "Quando canta, vire uma criatura alvo."
+    },
+    {
+      "nome": "Leviatã de Vidro",
+      "raridade": "rara",
+      "custo": 7,
+      "poder": 7,
+      "vida": 7,
+      "tipo": "criatura — leviatã",
+      "texto": "Atropelar. Frágil como o nome diz."
+    },
+    {
+      "nome": "Tempestade Engarrafada",
+      "raridade": "rara",
+      "custo": 5,
+      "poder": 5,
+      "vida": 3,
+      "tipo": "criatura — elemental",
+      "texto": "Ímpeto."
+    },
+    {
+      "nome": "A Maré que Lembra",
+      "raridade": "mitica",
+      "custo": 8,
+      "poder": 8,
+      "vida": 8,
+      "tipo": "criatura lendária — maré",
+      "texto": "Quando entra, devolva tudo ao dono. Quase tudo."
+    },
+    {
+      "nome": "Peixinho Dourado",
+      "raridade": "comum",
+      "custo": 6,
+      "poder": 1,
+      "vida": 1,
+      "tipo": "criatura — peixe",
+      "texto": "Brilha. Só brilha."
+    },
+    {
+      "nome": "Kraken de Bolso",
+      "raridade": "comum",
+      "custo": 2,
+      "poder": 5,
+      "vida": 5,
+      "tipo": "criatura — kraken",
+      "texto": "Pequeno no nome, enorme no problema."
+    }
+  ]
+}
