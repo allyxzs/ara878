@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara878
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara878 demo
+          ./bin/ara878 analisar exemplo/set-demo.json
+          ./bin/ara878 booster --semente 878
+          ./bin/ara878 carta leviatã /tmp/carta-878.svg
+          ./bin/ara878 grafico /tmp/ara878-grafico.svg
+          diff assets/grafico.svg /tmp/ara878-grafico.svg
