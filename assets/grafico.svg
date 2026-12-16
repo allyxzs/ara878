@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="520" viewBox="0 0 820 520">
+<rect width="100%" height="100%" fill="#f3e9d2"/>
+<text x="40" y="42" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#33241a">ARA 878 · Cartas Colecionáveis — eficiência do set Marés de Vidro</text>
+<text x="40" y="66" font-family="Georgia,serif" font-size="13" fill="#6b543e">corpo (poder+vida) por ponto de custo · a linha é a régua de 2,2 das comuns</text>
+<text x="240" y="105" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Kraken de Bolso</text>
+<rect x="250" y="92" width="430" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="688" y="105" font-family="monospace" font-size="11.5" fill="#33241a">5.00 · quebrada — nerfar</text>
+<text x="240" y="134" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Caranguejo de Bolso</text>
+<rect x="250" y="121" width="258" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="516" y="134" font-family="monospace" font-size="11.5" fill="#33241a">3.00 · quebrada — nerfar</text>
+<text x="240" y="163" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Âncora de Prata</text>
+<rect x="250" y="150" width="201" height="18" fill="#7fb069" stroke="#33241a"/>
+<text x="459" y="163" font-family="monospace" font-size="11.5" fill="#33241a">2.33 · no ponto</text>
+<text x="240" y="192" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Rede de Pesca Velha</text>
+<rect x="250" y="179" width="172" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="430" y="192" font-family="monospace" font-size="11.5" fill="#33241a">2.00 · no ponto</text>
+<text x="240" y="221" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">A Maré que Lembra</text>
+<rect x="250" y="208" width="172" height="18" fill="#c0392b" stroke="#33241a"/>
+<text x="430" y="221" font-family="monospace" font-size="11.5" fill="#33241a">2.00 · no ponto</text>
+<text x="240" y="250" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Leviatã de Vidro</text>
+<rect x="250" y="237" width="172" height="18" fill="#e8b34b" stroke="#33241a"/>
+<text x="430" y="250" font-family="monospace" font-size="11.5" fill="#33241a">2.00 · no ponto</text>
+<text x="240" y="279" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Capitã do Nevoeiro</text>
+<rect x="250" y="266" width="150" height="18" fill="#7fb069" stroke="#33241a"/>
+<text x="408" y="279" font-family="monospace" font-size="11.5" fill="#33241a">1.75 · no ponto</text>
+<text x="240" y="308" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Cais Abandonado</text>
+<rect x="250" y="295" width="150" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="408" y="308" font-family="monospace" font-size="11.5" fill="#33241a">1.75 · no ponto</text>
+<text x="240" y="337" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Onda Teimosa</text>
+<rect x="250" y="324" width="143" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="401" y="337" font-family="monospace" font-size="11.5" fill="#33241a">1.67 · no ponto</text>
+<text x="240" y="366" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Faroleiro Aposentado</text>
+<rect x="250" y="353" width="143" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="401" y="366" font-family="monospace" font-size="11.5" fill="#33241a">1.67 · no ponto</text>
+<text x="240" y="395" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Sereia do Porto</text>
+<rect x="250" y="382" width="138" height="18" fill="#7fb069" stroke="#33241a"/>
+<text x="396" y="395" font-family="monospace" font-size="11.5" fill="#33241a">1.60 · no ponto</text>
+<text x="240" y="424" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Tempestade Engarrafada</text>
+<rect x="250" y="411" width="138" height="18" fill="#e8b34b" stroke="#33241a"/>
+<text x="396" y="424" font-family="monospace" font-size="11.5" fill="#33241a">1.60 · no ponto</text>
+<text x="240" y="453" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Gaivota Mensageira</text>
+<rect x="250" y="440" width="129" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="387" y="453" font-family="monospace" font-size="11.5" fill="#33241a">1.50 · no ponto</text>
+<text x="240" y="482" font-family="Georgia,serif" font-size="12.5" text-anchor="end" fill="#33241a">Peixinho Dourado</text>
+<rect x="250" y="469" width="29" height="18" fill="#b8a88a" stroke="#33241a"/>
+<text x="287" y="482" font-family="monospace" font-size="11.5" fill="#33241a">0.33 · fraca — buffar ou baratear</text>
+<line x1="439" y1="84" x2="439" y2="498" stroke="#8a3324" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="40" y="505" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#6b543e">o Kraken de Bolso estourou a régua; o Peixinho Dourado pede buff — é para isso que serve o gráfico</text>
+</svg>
